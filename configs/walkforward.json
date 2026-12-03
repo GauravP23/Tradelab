@@ -1,0 +1,14 @@
+{
+  "strategy": "sma_cross",
+  "param_grid": {
+    "fast": [5, 10, 20, 30],
+    "slow": [40, 60, 90, 120]
+  },
+  "train_bars": 504,
+  "test_bars": 126,
+  "step_bars": 126,
+  "objective": "sharpe",
+  "workers": 4,
+  "costs": { "commission_bps": 1.0, "slippage_bps": 2.0, "latency_bars": 1 },
+  "data": { "rows": 3000, "seed": 42 }
+}

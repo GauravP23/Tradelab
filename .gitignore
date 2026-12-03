@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+build/
+.pytest_cache/
+artifacts/*.json
+reports/*.html
+data/*.csv
+.venv/

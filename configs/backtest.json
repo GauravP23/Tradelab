@@ -1,0 +1,13 @@
+{
+  "strategy": { "name": "sma_cross", "params": { "fast": 20, "slow": 60 } },
+  "costs": { "commission_bps": 1.0, "slippage_bps": 2.0, "latency_bars": 1 },
+  "backtest": {
+    "initial_capital": 100000.0,
+    "leverage": 1.0,
+    "allow_short": true,
+    "bars_per_year": 252.0,
+    "risk_free_rate": 0.0
+  },
+  "data_path": "",
+  "seed": 42
+}
